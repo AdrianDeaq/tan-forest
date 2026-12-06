@@ -1,0 +1,17 @@
+{
+  "name": "tan-forest-mp",
+  "version": "1.0.0",
+  "description": "Tan Forest - 4 player co-op web game (Express + WebSocket)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "build": "node convert.js",
+    "start": "node server.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "compression": "^1.7.4",
+    "express": "^4.19.2",
+    "ws": "^8.17.0"
+  }
+}
